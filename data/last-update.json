@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T13:59:09Z",
-  "status": "success",
+  "updatedAt": "2026-12-02T14:50:25Z",
+  "status": "partial",
   "instrumentCount": 22,
   "log": [
     "United States: loaded 5 instruments from usa.json",
@@ -8,10 +8,10 @@
     "Hong Kong: loaded 5 instruments from hongkong.json",
     "India: loaded 6 instruments from india.json",
     "Loaded 22 instruments from Phase 1 country files.",
-    "USA: Treasury curve updated for 2026-11-30T00:00:00; 14 tenors.",
+    "USA: ERROR HTTP Error 404: Not Found",
     "Hong Kong: HKMA returned 7 indicative-price rows.",
     "Singapore MAS: page fetched; found 4/6 tracked issue codes.",
-    "Singapore: MAS live benchmark data parsed for 3/6 tracked issues (2026-12-01).",
+    "Singapore: MAS live benchmark data parsed for 4/6 tracked issues (2026-12-02).",
     "India: Phase 1 RBI instrument universe preserved; no unverified live quote was inferred."
   ]
 }
