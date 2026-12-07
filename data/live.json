@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.9",
-  "updatedAt": "2026-12-07T05:56:08Z",
+  "updatedAt": "2026-12-07T18:29:07Z",
   "status": "success",
   "sources": {
     "usa": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
@@ -31,59 +31,59 @@
   },
   "hongkongIndicative": [
     {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "term": "1W",
-      "issue_no": "Q2636",
-      "yield": 2.88,
+      "issue_no": "Q2637",
+      "yield": 2.95,
       "price": null,
       "source": "HKMA"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "term": "1M",
-      "issue_no": "Q2639",
-      "yield": 2.98,
+      "issue_no": "Q2640",
+      "yield": 3.15,
       "price": null,
       "source": "HKMA"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "term": "3M",
       "issue_no": "Q2648",
-      "yield": 3.14,
+      "yield": 3.2,
       "price": null,
       "source": "HKMA"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "term": "6M",
       "issue_no": "H2677",
-      "yield": 3.19,
+      "yield": 3.23,
       "price": null,
       "source": "HKMA"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "term": "9M",
       "issue_no": "Y2694",
-      "yield": 3.28,
+      "yield": 3.3,
       "price": null,
       "source": "HKMA"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "term": "12M",
       "issue_no": "Y2697",
-      "yield": 3.37,
+      "yield": 3.4,
       "price": null,
       "source": "HKMA"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "term": "2 YR",
       "issue_no": "02Y2811",
-      "yield": 3.765,
-      "price": 99.55,
+      "yield": 3.695,
+      "price": 99.68,
       "source": "HKMA"
     }
   ],
@@ -91,7 +91,7 @@
     "source": "MAS",
     "status": "fetched_no_safe_data",
     "rows": [],
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "matchedInstruments": 0
   },
   "instrumentCount": 22,
