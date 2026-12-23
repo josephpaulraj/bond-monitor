@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.9",
-  "updatedAt": "2026-12-22T18:41:10Z",
+  "updatedAt": "2026-12-23T04:37:24Z",
   "status": "success",
   "sources": {
     "usa": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
@@ -11,19 +11,19 @@
   "usaCurve": {
     "source": "U.S. Treasury",
     "status": "success",
-    "date": "2026-12-21T00:00:00",
+    "date": "2026-12-22T00:00:00",
     "curve": {
-      "1 Mo": 4.31,
-      "1.5 Mo": 4.38,
+      "1 Mo": 4.34,
+      "1.5 Mo": 4.41,
       "2 Mo": 4.45,
       "3 Mo": 4.45,
-      "4 Mo": 4.54,
+      "4 Mo": 4.55,
       "6 Mo": 4.65,
-      "1 Yr": 4.76,
-      "2 Yr": 4.86,
-      "3 Yr": 4.86,
+      "1 Yr": 4.74,
+      "2 Yr": 4.85,
+      "3 Yr": 4.85,
       "5 Yr": 4.86,
-      "7 Yr": 4.93,
+      "7 Yr": 4.92,
       "10 Yr": 5.02,
       "20 Yr": 5.44,
       "30 Yr": 5.41
@@ -174,7 +174,7 @@
       "verified_as_of": "2026-08-11",
       "liveYield": 5.02,
       "livePrice": null,
-      "liveDate": "2026-12-21T00:00:00",
+      "liveDate": "2026-12-22T00:00:00",
       "dataStatus": "live U.S. Treasury benchmark yield",
       "previousYield": null
     },
@@ -195,7 +195,7 @@
       "verified_as_of": "2026-08-11",
       "liveYield": 4.86,
       "livePrice": null,
-      "liveDate": "2026-12-21T00:00:00",
+      "liveDate": "2026-12-22T00:00:00",
       "dataStatus": "live U.S. Treasury benchmark yield",
       "previousYield": null
     },
@@ -216,7 +216,7 @@
       "verified_as_of": "2026-08-11",
       "liveYield": 5.41,
       "livePrice": null,
-      "liveDate": "2026-12-21T00:00:00",
+      "liveDate": "2026-12-22T00:00:00",
       "dataStatus": "live U.S. Treasury benchmark yield",
       "previousYield": null
     },
@@ -569,7 +569,7 @@
     "Hong Kong: loaded 5 instruments from hongkong.json",
     "India: loaded 6 instruments from india.json",
     "Loaded 22 instruments from Phase 1 country files.",
-    "USA: Treasury curve updated for 2026-12-21T00:00:00; 14 tenors.",
+    "USA: Treasury curve updated for 2026-12-22T00:00:00; 14 tenors.",
     "Hong Kong: HKMA returned 7 indicative-price rows.",
     "Singapore MAS: page fetched; found 4/6 tracked issue codes.",
     "Singapore: MAS live benchmark data parsed for 2/6 tracked issues (2026-12-22).",
