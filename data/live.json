@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.9",
-  "updatedAt": "2026-12-23T22:30:59Z",
+  "updatedAt": "2026-12-24T04:42:33Z",
   "status": "success",
   "sources": {
     "usa": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
@@ -31,59 +31,59 @@
   },
   "hongkongIndicative": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "term": "1W",
       "issue_no": "Q2639",
-      "yield": 3.97,
+      "yield": 3.9,
       "price": null,
       "source": "HKMA"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "term": "1M",
       "issue_no": "Q2642",
-      "yield": 3.79,
+      "yield": 3.61,
       "price": null,
       "source": "HKMA"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "term": "3M",
       "issue_no": "Q2651",
-      "yield": 3.38,
+      "yield": 3.4,
       "price": null,
       "source": "HKMA"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "term": "6M",
       "issue_no": "H2680",
-      "yield": 3.38,
+      "yield": 3.4,
       "price": null,
       "source": "HKMA"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "term": "9M",
       "issue_no": "Y2695",
-      "yield": 3.38,
+      "yield": 3.42,
       "price": null,
       "source": "HKMA"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "term": "12M",
       "issue_no": "Y2698",
-      "yield": 3.38,
+      "yield": 3.41,
       "price": null,
       "source": "HKMA"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "term": "2 YR",
       "issue_no": "02Y2811",
-      "yield": 3.793,
-      "price": 99.51,
+      "yield": 3.799,
+      "price": 99.5,
       "source": "HKMA"
     }
   ],
