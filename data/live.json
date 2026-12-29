@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.9",
-  "updatedAt": "2026-12-29T01:27:10Z",
+  "updatedAt": "2026-12-29T14:28:06Z",
   "status": "success",
   "sources": {
     "usa": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
@@ -31,86 +31,72 @@
   },
   "hongkongIndicative": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "term": "1W",
       "issue_no": "Q2640",
-      "yield": 4.06,
+      "yield": 4.08,
       "price": null,
       "source": "HKMA"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "term": "1M",
       "issue_no": "Q2643",
-      "yield": 3.5,
+      "yield": 3.45,
       "price": null,
       "source": "HKMA"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "term": "3M",
       "issue_no": "Q2651",
-      "yield": 3.4,
+      "yield": 3.31,
       "price": null,
       "source": "HKMA"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "term": "6M",
       "issue_no": "H2680",
-      "yield": 3.4,
+      "yield": 3.31,
       "price": null,
       "source": "HKMA"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "term": "9M",
       "issue_no": "Y2695",
-      "yield": 3.4,
+      "yield": 3.34,
       "price": null,
       "source": "HKMA"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "term": "12M",
       "issue_no": "Y2698",
-      "yield": 3.4,
+      "yield": 3.34,
       "price": null,
       "source": "HKMA"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "term": "2 YR",
       "issue_no": "02Y2811",
-      "yield": 3.8,
-      "price": 99.5,
+      "yield": 3.851,
+      "price": 99.41,
       "source": "HKMA"
     }
   ],
   "singaporeBenchmark": {
     "source": "MAS",
     "status": "success",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "rows": [
-      {
-        "issue_code": "NZ16100X",
-        "yield": null,
-        "price": 99.45,
-        "date": "2026-12-28",
-        "source": "MAS"
-      },
       {
         "issue_code": "NY25200N",
         "yield": null,
-        "price": 100.1,
-        "date": "2026-12-28",
-        "source": "MAS"
-      },
-      {
-        "issue_code": "NA16100H",
-        "yield": null,
-        "price": 100.95,
-        "date": "2026-12-28",
+        "price": 99.63,
+        "date": "2026-12-29",
         "source": "MAS"
       }
     ],
@@ -120,7 +106,7 @@
       "NY25200N",
       "NZ16100X"
     ],
-    "matchedInstruments": 3
+    "matchedInstruments": 1
   },
   "instrumentCount": 22,
   "instruments": [
@@ -276,17 +262,16 @@
       "currency": "SGD",
       "coupon": 2.25,
       "yield": null,
-      "price": 99.45,
+      "price": null,
       "maturity": "2036-08-01",
       "rating": "AAA",
       "source": "MAS",
       "source_url": "https://eservices.mas.gov.sg/Statistics/fdanet/SgsBenchmarkIssuePrices.aspx/BondPricesAndYields.aspx",
       "verified_as_of": "2026-08-11",
       "liveYield": null,
-      "livePrice": 99.45,
-      "liveDate": "2026-12-28",
-      "dataStatus": "live MAS SGS data",
-      "previousPrice": null
+      "livePrice": null,
+      "liveDate": null,
+      "dataStatus": "source-backed seed"
     },
     {
       "market": "Singapore",
@@ -297,15 +282,15 @@
       "currency": "SGD",
       "coupon": 2.25,
       "yield": null,
-      "price": 100.1,
+      "price": 99.63,
       "maturity": "2040-07-01",
       "rating": "AAA",
       "source": "MAS",
       "source_url": "https://eservices.mas.gov.sg/Statistics/fdanet/SgsBenchmarkIssuePrices.aspx/BondPricesAndYields.aspx",
       "verified_as_of": "2026-08-11",
       "liveYield": null,
-      "livePrice": 100.1,
-      "liveDate": "2026-12-28",
+      "livePrice": 99.63,
+      "liveDate": "2026-12-29",
       "dataStatus": "live MAS SGS data",
       "previousPrice": null
     },
@@ -318,17 +303,16 @@
       "currency": "SGD",
       "coupon": 2.75,
       "yield": null,
-      "price": 100.95,
+      "price": null,
       "maturity": "2046-03-01",
       "rating": "AAA",
       "source": "MAS",
       "source_url": "https://eservices.mas.gov.sg/Statistics/fdanet/SgsBenchmarkIssuePrices.aspx/BondPricesAndYields.aspx",
       "verified_as_of": "2026-08-11",
       "liveYield": null,
-      "livePrice": 100.95,
-      "liveDate": "2026-12-28",
-      "dataStatus": "live MAS SGS data",
-      "previousPrice": null
+      "livePrice": null,
+      "liveDate": null,
+      "dataStatus": "source-backed seed"
     },
     {
       "market": "Singapore",
@@ -580,7 +564,7 @@
     "USA: Treasury curve updated for 2026-12-28T00:00:00; 14 tenors.",
     "Hong Kong: HKMA returned 7 indicative-price rows.",
     "Singapore MAS: page fetched; found 4/6 tracked issue codes.",
-    "Singapore: MAS live benchmark data parsed for 3/6 tracked issues (2026-12-28).",
+    "Singapore: MAS live benchmark data parsed for 1/6 tracked issues (2026-12-29).",
     "India: Phase 1 RBI instrument universe preserved; no unverified live quote was inferred."
   ]
 }
